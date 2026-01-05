@@ -1,7 +1,7 @@
 title-text: "I USE LINUX BTW"
 title-color: "#FFFFFF"
 
-desktop-image: "proxy-image.png"
+desktop-image: "tux_pee.png"
 
 + boot_menu {
     left = 50%
