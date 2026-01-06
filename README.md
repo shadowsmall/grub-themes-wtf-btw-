@@ -1,4 +1,4 @@
-# grub-themes-wtf-btw-
+# grub-themes-wtf-btw
 
 themes for grub !! 
 
